@@ -1,9 +1,7 @@
-# The Wiki for gists
-
-This wiki will guide you how to install, update, and troubleshoot if something goes wrong.
-Keep note that this guide may or may not different from your experience. It is recommended that you need to do some research before this.
-
 # How to install?
+
+This wiki will guide you how to install your brand new macOS installation. 
+Keep note that this guide may or may not different from your experience. It is recommended that you need to do some research before this.
 
 ### You need:
 - USB or some sort of storage media (no capacity limit)
