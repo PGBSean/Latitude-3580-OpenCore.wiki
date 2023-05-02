@@ -45,9 +45,6 @@ Keep note that this guide may or may not different from your experience. It is r
 > Takes 20 minutes if you're on SSD
 
 10. Done!
-
-# Troubleshoot
-wait
  
 
 
