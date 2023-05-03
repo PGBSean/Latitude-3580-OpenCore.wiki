@@ -9,6 +9,8 @@ Keep note that this guide may or may not different from your experience. It is r
 - The latest EFI from this repository
 - Your Dell Latitude 3580 laptop
 
+### Before install
+
 1. First, to perform a successful install, you need to turn off or suspend BitLocker (if you have Windows installed) and wipe your internal storage just for in case your drive refuses to boot to OpenCore
 > This can be done by typing "Manage BitLocker" from the search bar and turn off BitLocker or suspend BitLocker (administrator privileges is required)
 
@@ -28,6 +30,8 @@ Keep note that this guide may or may not different from your experience. It is r
 
 4. Once you booted into the OpenCore GUI Picker, select EFI (dmg) option. Let it boot.
 
+### During install
+
 5. Once you in the macOS Recovery screen, go to Disk Utility and show all your drives by hold Windows + 2, and then select your internal storage media you want to install to. Select that drive and format to APFS or macOS Journaled 
 > If you want to optimize your SSD, choose APFS. If not for compatibility, choose Journaled instead.
 
@@ -38,6 +42,8 @@ Keep note that this guide may or may not different from your experience. It is r
 > INTERNET IS REQUIRED!!
 
 8. let it download
+
+### After install
 
 9. When it's rebooting, unplug your EFI drive, and let it prepare for the OS to initialize
 > Takes 20 minutes if you're on SSD
