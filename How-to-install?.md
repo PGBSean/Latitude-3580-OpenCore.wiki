@@ -19,7 +19,7 @@ Keep note that this guide may or may not different from your experience. It is r
 2. Second, extract the compressed file of the EFI and put it on the root directory of your storage media
 > Format your drive as FAT32, or Large FAT32 if you're using a storage media above 32GB.
 
-> Don't forget to make the com.apple.recovery.boot folder, not sure how? [How to create com.apple.recovery.boot folder](https://dortania.github.io/OpenCore-Install-Guide/installer-guide/)
+> Don't forget to make the com.apple.recovery.boot folder, not sure how? [Click me I'm trusty](https://dortania.github.io/OpenCore-Install-Guide/installer-guide/)
 
 3. Boot into your EFI storage media.
 > Smash the F11 key or F2 if you need to tweak sth else
